@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shrinkr - URL shortener</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>Shrinkr</h1>
+    <p>Turn long links into short ones.</p>
+    <form id="form">
+      <input id="url" type="url" placeholder="Paste a long link" aria-label="Long link" required>
+      <input id="code" placeholder="Custom code (optional)" aria-label="Custom code" maxlength="30">
+      <button id="btn">Shorten</button>
+    </form>
+    <p id="status" role="status"></p>
+    <h2>Your links</h2>
+    <button id="refresh" type="button">Refresh clicks</button>
+    <ul id="list"></ul>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
